@@ -1,0 +1,442 @@
+/* 
+  Localizable.strings
+  Shizuka Bloom
+
+  Created by cmStudent on 2026/02/12.
+  
+*/
+/* Settings */
+"settings_title" = "Settings";
+"settings_section_general" = "General";
+"settings_section_data" = "Data";
+"settings_section_account" = "Account";
+
+"settings_edit_profile_title" = "Edit Profile";
+"settings_edit_profile_subtitle" = "Change your name and photo";
+
+"settings_darkmode_title" = "Dark Mode";
+"settings_darkmode_subtitle" = "Use a dark appearance";
+
+"settings_language_title" = "Language";
+
+"settings_delete_account" = "Delete Account";
+"settings_logout" = "Log Out";
+
+/* Edit name sheet */
+"settings_edit_name_title" = "Edit Name";
+"settings_edit_name_placeholder" = "Name";
+"settings_close" = "Close";
+"settings_save" = "Save";
+
+/* Language menu */
+"lang_system_title" = "System";
+"lang_system_sub" = "Follow iPhone language";
+"lang_ja_title" = "Japanese";
+"lang_ja_sub" = "Show app in Japanese";
+"lang_en_title" = "English";
+"lang_en_sub" = "Show app in English";
+
+/* Edit Profile */
+"edit_profile_title" = "Edit Profile";
+"edit_profile_change_photo" = "Change Photo";
+
+"edit_profile_section_basic" = "Basic";
+"edit_profile_section_daily_goal" = "Daily Goal";
+"edit_profile_section_motto" = "Focus Motto";
+"edit_profile_section_reminder" = "Reminder";
+"edit_profile_section_flower" = "Flower Style";
+
+"edit_profile_name_label" = "Name";
+"edit_profile_name_placeholder" = "Display name";
+
+"edit_profile_minutes_format" = "%d min";
+"edit_profile_minutes_hint" = "Set in 10-minute steps";
+
+"edit_profile_motto_placeholder" = "e.g. Social media only during breaks";
+"edit_profile_motto_hint" = "This can be shown as your rule on Home";
+
+"edit_profile_reminder_toggle" = "Enable notifications";
+"edit_profile_reminder_before" = "Before start";
+
+"edit_profile_reminder_5" = "5 min before";
+"edit_profile_reminder_10" = "10 min before";
+"edit_profile_reminder_15" = "15 min before";
+"edit_profile_reminder_30" = "30 min before";
+
+"edit_profile_reminder_off" = "Notifications are off";
+
+"edit_profile_save" = "Save";
+
+/* Flowers */
+"flower_sakura" = "Sakura";
+"flower_sunflower" = "Sunflower";
+"flower_tulip" = "Tulip";
+"flower_rose" = "Rose";
+
+/* Tabs */
+"tab_home" = "Home";
+"tab_goals" = "Goals";
+"tab_group" = "Group";
+"tab_analysis" = "Analysis";
+
+/* Home */
+"home_header_title" = "Focus Bloom 🌸";
+
+"home_today_goal_title" = "Today's Goal";
+"home_today_goal_progress_format" = "%d / %d min";
+"home_today_goal_achieved" = "Completed! 🌸";
+"home_today_goal_remaining_format" = "%d min left to complete";
+
+"home_goals_title" = "Goals";
+"home_goals_add_button" = "Add Goal";
+
+"home_upcoming_sensors_format" = "Sensors: %@";
+"home_upcoming_now" = "Now";
+"home_upcoming_in_minutes_format" = "In %d min";
+
+"home_empty_title" = "No goals yet";
+"home_empty_subtitle" = "Tap “Add Goal” to create\na new goal 🌱";
+
+/* Stat titles */
+"home_stat_focus_title" = "This Week Focus";
+"home_stat_achievement_title" = "Achievement";
+"home_stat_detox_title" = "Detox Time";
+"home_stat_streak_title" = "Streak";
+
+/* Units */
+"unit_minutes" = "min";
+"unit_percent" = "%";
+"unit_days" = "days";
+
+/* GoalCard */
+"goalcard_label_date" = "Date";
+"goalcard_label_time" = "Time";
+
+/* Analysis */
+"analysis_title" = "Focus Analysis";
+
+"analysis_stat_total_focus" = "All-Time Focus";
+"analysis_stat_achievement" = "Achievement";
+"analysis_stat_detox" = "Detox Time";
+"analysis_stat_streak" = "Streak";
+
+"analysis_tab_focus" = "Focus";
+"analysis_tab_achievement" = "Achievement";
+"analysis_tab_streak" = "Streak";
+
+"analysis_last7days" = "Last 7 days";
+"analysis_last7days_with_unit_format" = "Last 7 days (%@)";
+
+"analysis_button_achievement_list" = "View Achievement Cards";
+
+/* Units */
+"unit_minutes" = "min";
+"unit_hours" = "hours";
+"unit_percent" = "%";
+"unit_days" = "days";
+
+/* Formats */
+"analysis_total_focus_hm_format" = "%d h %d min";
+
+/* Achievement list */
+"achievement_list_title" = "Achievement Cards";
+"achievement_share" = "Share";
+"achievement_list_empty_title" = "No achievement cards yet";
+"achievement_list_empty_subtitle" = "Sessions with 90%+ completion will appear here.";
+
+/* Achievement card */
+"achievement_default_goal" = "Goal";
+"achievement_title_format" = "%@ Completed!";
+"achievement_focus_hm_format" = "Focus: %d h %d min";
+"achievement_focus_m_format" = "Focus: %d min";
+
+/* Tags */
+"tag_screen" = "Screen";
+"tag_motion" = "Motion";
+"tag_sound" = "Sound";
+"tag_focus" = "Focus";
+
+/* Common */
+"common_cancel" = "Cancel";
+"common_save" = "Save";
+"common_ok" = "OK";
+
+/* App */
+"app_title" = "Focus Bloom 🌸";
+
+/* GoalCreateView */
+"goal_create_title" = "Create a Goal";
+"goal_create_placeholder_title" = "What will you do? (e.g., Read a book)";
+"goal_create_start" = "Start";
+"goal_create_end" = "End";
+"goal_create_range_separator" = "–";
+"goal_create_sensor_title" = "Select sensors (multiple OK)";
+"goal_create_sensor_hint" = "* Select at least one";
+"goal_create_flower_title" = "Choose a flower";
+"goal_create_button" = "Create";
+
+/* GoalsListView */
+"goals_title" = "Goals";
+"goals_filter_upcoming" = "Upcoming";
+"goals_filter_all" = "All";
+"goals_subtitle_upcoming_format" = "Upcoming: %d (Active %d)";
+"goals_subtitle_all_format" = "All: %d";
+"goals_search_placeholder" = "Search (title / sensor / flower)";
+"goals_empty_title" = "No goals to show";
+"goals_empty_subtitle" = "Tap + to add a new goal";
+"goals_menu_title" = "Goal Menu";
+"goals_menu_message_past" = "This goal is already past.\nPlease edit or remove it.";
+"goals_menu_message_normal" = "What would you like to do?";
+"goals_action_start" = "Start";
+"goals_action_edit" = "Edit";
+"goals_action_remove" = "Remove";
+"goals_remove_confirm_title" = "Remove this goal?";
+"goals_remove_confirm_message" = "This action can't be undone.";
+
+/* GoalEditSheet */
+"goal_edit_title" = "Edit Goal";
+"goal_edit_error_title" = "Can't save";
+"goal_edit_section_title" = "Title";
+"goal_edit_section_date" = "Date";
+"goal_edit_section_time" = "Time (5-min step)";
+"goal_edit_section_sensors" = "Sensors (at least one)";
+"goal_edit_section_flower" = "Flower";
+"goal_edit_title_placeholder" = "Activity (e.g., Reading)";
+"goal_edit_time_hint" = "* Past time can't be selected\n* End must be after start";
+"goal_edit_hint_title" = "Tips";
+"goal_edit_hint_body" = "• Tap to edit, swipe to remove\n• You can also “Start” before it begins";
+"goal_edit_error_empty_title" = "Please enter a title";
+"goal_edit_error_no_sensor" = "Select at least one sensor";
+"goal_edit_error_past_start" = "Start time is in the past";
+"goal_edit_error_end_before_start" = "End time must be after start";
+
+"goal_duration_minutes_format" = "%d min";
+"goal_list_date_format" = "Date: %@";
+"goal_list_time_format" = "Time: %@";
+
+"focus_today_goal" = "Today's Goal";
+"focus_completed" = "Completed";
+"focus_stat_continue" = "Duration";
+"focus_stat_interrupt" = "Interruptions";
+"focus_stat_goal" = "Goal";
+
+"time_hour_minute_format" = "%d h %d min";
+"time_minute_format" = "%d min";
+
+"focus_sensor_status" = "Sensor Status";
+"sensor_enabled" = "Enabled";
+"sensor_disabled" = "Disabled";
+
+"focus_today_goal" = "Today's Goal";
+"focus_completed" = "Completed";
+"focus_stat_continue" = "Duration";
+"focus_stat_interrupt" = "Interruptions";
+"focus_stat_goal" = "Goal";
+
+"time_hour_minute_format" = "%d h %d min";
+"time_minute_format" = "%d min";
+
+"focus_sensor_status" = "Sensor Status";
+"sensor_enabled" = "Enabled";
+"sensor_disabled" = "Disabled";
+
+"sensor_title_screen" = "Screen";
+"sensor_title_motion" = "Motion";
+"sensor_title_sound" = "Sound";
+
+"focus_exit_title" = "Focus Mode";
+"focus_exit_continue" = "Continue";
+"focus_exit_stop" = "Stop";
+
+"completion_title" = "Focus Complete!";
+"completion_total_focus" = "Total Focus Time";
+"completion_today_result" = "Today's Result";
+"completion_goal_minutes_format" = "Goal: %d min";
+"completion_achievement_format" = "Achievement: %d%%";
+"completion_interrupt_format" = "Interruptions: %d";
+"completion_focus_theme" = "Focus Theme";
+"completion_back_home" = "Back to Home";
+
+"sensor_row_motion" = "Motion:";
+"sensor_row_sound" = "Sound:";
+"sensor_row_screen" = "Screen:";
+
+"sensor_motion_moving" = "moving";
+"sensor_motion_still" = "still";
+"sensor_sound_db_format" = "%d dB";
+
+"sensor_status_caution" = "Caution";
+"sensor_status_good" = "Good";
+"sensor_status_quiet" = "Quiet";
+
+"sensor_screen_active" = "Active";
+"sensor_screen_background" = "Background";
+"sensor_screen_locked" = "Locked";
+
+"sensor_screen_sub_active" = "active";
+"sensor_screen_sub_background" = "background";
+"sensor_screen_sub_locked" = "locked";
+
+
+
+/* Group */
+"group_title_create_join" = "Create / Join Group";
+"group_mode_create" = "Create";
+"group_mode_join" = "Join";
+
+"group_create_title" = "Create Group";
+"group_field_name" = "Group name (required)";
+"group_start_title" = "Start";
+"group_start_picker_label" = "Start time";
+"group_duration_format" = "Duration: %d min";
+"group_status_copied_code" = "Invite code copied";
+
+"group_create_btn_create" = "Create group";
+"group_create_btn_creating" = "Creating...";
+
+"group_details_title" = "Details";
+"group_field_purpose_optional" = "Purpose (optional)";
+
+"group_toggle_screen" = "Screen sensor";
+"group_toggle_motion" = "Motion sensor";
+"group_toggle_sound" = "Sound sensor";
+
+"group_start_at_format" = "Scheduled: %@";
+
+"group_alert_created_title" = "Group created";
+"group_alert_created_message" = "Go to Join and enter the invite code.";
+
+"group_error_name_required" = "Group name is required";
+"group_error_create_failed" = "Create failed";
+
+"group_copy" = "Copy";
+"group_copy_done" = "Copied";
+
+"group_start_mode_now" = "Start now";
+"group_start_mode_after10" = "Start in 10 min";
+"group_start_mode_pick" = "Pick start time";
+
+/* Join */
+"group_join_title" = "Join Group";
+"group_join_hint" = "Enter the invite code from your friend";
+"group_join_placeholder" = "e.g. ABC-123";
+"group_field_nickname_required" = "Nickname (required)";
+"group_join_flower_label" = "Flower";
+"group_join_avatar_label" = "Avatar";
+"group_join_btn" = "Join and start";
+"group_error_join_failed" = "Failed to join";
+
+/* Waiting */
+"waiting_title" = "Waiting";
+"waiting_subtitle" = "Session will start automatically.";
+"waiting_remaining_format" = "Starts in %@";
+"waiting_members_count" = "Members (%d)";
+"waiting_no_members" = "No members yet";
+
+/* Focus */
+"focus_default_title" = "Focus Session";
+"focus_status_active" = "Focusing 🌿";
+"focus_status_break" = "Break / Using device";
+"focus_team_status" = "Team Status";
+"focus_realtime" = "Realtime";
+"focus_count_focusing" = "Focusing";
+"focus_count_members" = "Members";
+"focus_member_active" = "Focusing";
+"focus_member_waiting" = "Waiting";
+
+
+/* Complete */
+"complete_title" = "Session Completed 🌿";
+"complete_duration_format" = "%d min";
+"complete_label_time" = "Time";
+"complete_label_members" = "Members";
+"complete_label_focus" = "Focusing";
+"complete_member_list" = "Member List";
+"complete_no_members" = "No member data";
+"complete_back_button" = "Back";
+"complete_note" = "This session code is no longer valid.";
+"complete_people_fmt" = "%d people";
+"complete_focusing_fmt" = "%d focusing";
+"group_status_focusing_emoji" = "🌿";
+"group_status_sleep_emoji" = "😴";
+/*auth*/
+"common_ok" = "OK";
+
+"auth_app_title" = "SHIZUKA BLOOM";
+"auth_app_tagline" = "Put your phone down, let your mind bloom.";
+
+"auth_login_title" = "Login";
+"auth_no_account" = "Don't Have An Account?";
+"auth_signup_link" = "Sign up";
+
+"auth_email_placeholder" = "Enter your email address";
+"auth_password_placeholder" = "Enter your password";
+"auth_password_create_placeholder" = "Create a password";
+"auth_password_confirm_placeholder" = "Confirm password";
+
+"auth_remember_me" = "Remember Me";
+"auth_forgot_password" = "Forgot Password?";
+"auth_reset_sending" = "Sending...";
+
+"auth_reset_alert_title" = "Password Reset";
+"auth_reset_enter_email_first" = "Please enter your email first.";
+"auth_reset_sent_message_fmt" = "We sent a password reset email to:\n%@";
+
+"auth_login_button" = "Login";
+"auth_login_loading" = "Logging in...";
+
+"auth_or_continue" = "Or Continue With";
+"auth_google_button" = "Continue with Google";
+
+"auth_error_email_password_required" = "Email and password are required.";
+"auth_error_displayname_required" = "Display name is required.";
+"auth_error_password_mismatch" = "Password does not match.";
+
+"auth_create_account_title" = "Create Account";
+"auth_create_account_subtitle" = "New here? Create your account.";
+"auth_displayname_placeholder" = "Display name";
+
+"auth_signup_button" = "Sign up";
+"auth_signup_loading" = "Creating...";
+
+"auth_back_to_login" = "Back to Login";
+
+/* Common */
+"common_cancel" = "Cancel";
+
+/* Focus Room */
+"focus_default_title" = "Focus Room";
+"focus_status_active" = "Focusing";
+"focus_status_break" = "Break";
+
+"focus_team_status" = "Team Status";
+"focus_realtime" = "Real-time";
+"focus_count_focusing" = "Focusing";
+"focus_count_members" = "Members";
+"focus_member_active" = "Focusing";
+"focus_member_waiting" = "Waiting";
+
+/* Leave group */
+"focus_leave_title" = "Leave this group?";
+"focus_leave_message" = "You will be removed from the member list.";
+"focus_leave_confirm" = "Leave";
+
+"home_today_goal_title" = "Today's Goal";
+"home_today_goal_progress_format" = "%d / %d min";
+"home_today_goal_achieved" = "Goal achieved!";
+"home_today_goal_remaining_format" = "%d min to reach the goal";
+
+"goals_count" = "Scheduled: %d (Active %d)";
+
+
+"settings_testmode_title" = "Test Mode";
+"settings_testmode_subtitle" = "Shorten focus timer for demo/debug.";
+
+"settings_testduration_title" = "Test Duration";
+"settings_testduration_subtitle" = "Applied to all focus sessions while Test Mode is ON.";
+
+"settings_testduration_option_seconds" = "%ds";
+"settings_testduration_current_format" = "%ds";
+
+
+"edit_profile_tap_photo_hint" = "Tap photo to change";

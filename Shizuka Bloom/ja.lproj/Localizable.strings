@@ -1,0 +1,445 @@
+/* 
+  Localizable.strings
+  Shizuka Bloom
+
+  Created by cmStudent on 2026/02/12.
+  
+*/
+/* Settings */
+"settings_title" = "設定";
+"settings_section_general" = "一般";
+"settings_section_data" = "データ管理";
+"settings_section_account" = "アカウント";
+
+"settings_edit_profile_title" = "プロフィールを編集する";
+"settings_edit_profile_subtitle" = "名前・写真を変更できます";
+
+"settings_darkmode_title" = "ダークモード";
+"settings_darkmode_subtitle" = "見た目を暗くします";
+
+"settings_language_title" = "言語";
+
+"settings_delete_account" = "アカウントを解除";
+"settings_logout" = "ログアウト";
+
+/* Edit name sheet */
+"settings_edit_name_title" = "名前を編集";
+"settings_edit_name_placeholder" = "名前";
+"settings_close" = "閉じる";
+"settings_save" = "保存";
+
+/* Language menu */
+"lang_system_title" = "端末の設定";
+"lang_system_sub" = "iPhoneの言語に合わせます";
+"lang_ja_title" = "日本語";
+"lang_ja_sub" = "アプリ表示を日本語にします";
+"lang_en_title" = "English";
+"lang_en_sub" = "アプリ表示を英語にします";
+
+
+/* Edit Profile */
+"edit_profile_title" = "プロフィール編集";
+"edit_profile_change_photo" = "写真を変更";
+
+"edit_profile_section_basic" = "基本情報";
+"edit_profile_section_daily_goal" = "1日の目標";
+"edit_profile_section_motto" = "集中テーマ";
+"edit_profile_section_reminder" = "リマインダー";
+"edit_profile_section_flower" = "フラワースタイル";
+
+"edit_profile_name_label" = "名前";
+"edit_profile_name_placeholder" = "表示名";
+
+"edit_profile_minutes_format" = "%d 分";
+"edit_profile_minutes_hint" = "10分刻みで設定できます";
+
+"edit_profile_motto_placeholder" = "例：SNSは休憩中だけ";
+"edit_profile_motto_hint" = "ホームであなたのルールとして表示できます";
+
+"edit_profile_reminder_toggle" = "通知する";
+"edit_profile_reminder_before" = "開始の";
+
+"edit_profile_reminder_5" = "5分前";
+"edit_profile_reminder_10" = "10分前";
+"edit_profile_reminder_15" = "15分前";
+"edit_profile_reminder_30" = "30分前";
+
+"edit_profile_reminder_off" = "通知はオフです";
+
+"edit_profile_save" = "保存する";
+
+/* Flowers */
+"flower_sakura" = "桜";
+"flower_sunflower" = "向日葵";
+"flower_tulip" = "チューリップ";
+"flower_rose" = "バラ";
+
+/* Tabs */
+"tab_home" = "ホーム";
+"tab_goals" = "目標一覧";
+"tab_group" = "グループ";
+"tab_analysis" = "分析";
+
+/* Home */
+"home_header_title" = "Focus Bloom 🌸";
+
+"home_today_goal_title" = "今日の目標";
+"home_today_goal_progress_format" = "%d / %d 分";
+"home_today_goal_achieved" = "達成！🌸";
+"home_today_goal_remaining_format" = "あと %d 分で達成";
+
+"home_goals_title" = "目標一覧";
+"home_goals_add_button" = "目標を設定";
+
+"home_upcoming_sensors_format" = "センサー：%@";
+"home_upcoming_now" = "今すぐ";
+"home_upcoming_in_minutes_format" = "あと%d分";
+
+"home_empty_title" = "今は目標がありません";
+"home_empty_subtitle" = "右上の「目標を設定」から\n新しい目標を作成できます 🌱";
+
+/* Stat titles */
+"home_stat_focus_title" = "直近7日の集中";
+"home_stat_achievement_title" = "目標達成率";
+"home_stat_detox_title" = "スマホ断ち時間";
+"home_stat_streak_title" = "連続達成";
+
+/* Units */
+"unit_minutes" = "分";
+"unit_percent" = "%";
+"unit_days" = "日";
+
+/* GoalCard */
+"goalcard_label_date" = "日付";
+"goalcard_label_time" = "時間";
+
+
+/* Analysis */
+"analysis_title" = "集中分析";
+
+"analysis_stat_total_focus" = "全期間の集中";
+"analysis_stat_achievement" = "目標達成率";
+"analysis_stat_detox" = "スマホ断ち時間";
+"analysis_stat_streak" = "連続達成";
+
+"analysis_tab_focus" = "集中時間";
+"analysis_tab_achievement" = "達成率";
+"analysis_tab_streak" = "連続記録";
+
+"analysis_last7days" = "直近7日";
+"analysis_last7days_with_unit_format" = "直近7日（%@）";
+
+"analysis_button_achievement_list" = "成果カード一覧を見る";
+
+/* Units */
+"unit_minutes" = "分";
+"unit_hours" = "時間";
+"unit_percent" = "%";
+"unit_days" = "日";
+
+/* Formats */
+"analysis_total_focus_hm_format" = "%d時間%d分";
+
+
+/* Achievement list */
+"achievement_list_title" = "成果カード一覧";
+"achievement_share" = "共有";
+"achievement_list_empty_title" = "成果カードがありません";
+"achievement_list_empty_subtitle" = "集中達成（90%）した記録がここに表示されます。";
+
+/* Achievement card */
+"achievement_default_goal" = "目標";
+"achievement_title_format" = "%@ 完了！";
+"achievement_focus_hm_format" = "集中時間: %d時間%d分";
+"achievement_focus_m_format" = "集中時間: %d分";
+
+/* Tags */
+"tag_screen" = "画面";
+"tag_motion" = "動き";
+"tag_sound" = "音";
+"tag_focus" = "集中";
+
+/* Common */
+"common_cancel" = "キャンセル";
+"common_save" = "保存";
+"common_ok" = "OK";
+
+/* App */
+"app_title" = "Focus Bloom 🌸";
+
+/* GoalCreateView */
+"goal_create_title" = "目標を設定";
+"goal_create_placeholder_title" = "活動を入力（例：本を読む）";
+"goal_create_start" = "開始";
+"goal_create_end" = "終了";
+"goal_create_range_separator" = "〜";
+"goal_create_sensor_title" = "センサーを選ぶ（複数OK）";
+"goal_create_sensor_hint" = "※ 最低1つは選択してください";
+"goal_create_flower_title" = "花の種類を選ぶ";
+"goal_create_button" = "作成する";
+
+/* GoalsListView */
+"goals_title" = "目標一覧";
+"goals_filter_upcoming" = "予定";
+"goals_filter_all" = "すべて";
+"goals_subtitle_upcoming_format" = "予定：%d 件（有効 %d）";
+"goals_subtitle_all_format" = "すべて：%d 件";
+"goals_search_placeholder" = "検索（タイトル / センサー / 花）";
+"goals_empty_title" = "表示する目標がありません";
+"goals_empty_subtitle" = "右下の＋から目標を追加してみよう";
+"goals_menu_title" = "目標メニュー";
+"goals_menu_message_past" = "この目標は開始時刻を過ぎています。\n編集または解除を選んでください。";
+"goals_menu_message_normal" = "この目標で何をしますか？";
+"goals_action_start" = "開始する";
+"goals_action_edit" = "編集";
+"goals_action_remove" = "解除";
+"goals_remove_confirm_title" = "この目標を解除しますか？";
+"goals_remove_confirm_message" = "この操作は取り消せません。";
+
+/* GoalEditSheet */
+"goal_edit_title" = "目標を編集";
+"goal_edit_error_title" = "保存できません";
+"goal_edit_section_title" = "タイトル";
+"goal_edit_section_date" = "日付";
+"goal_edit_section_time" = "時間（5分刻み）";
+"goal_edit_section_sensors" = "センサー（最低1つ）";
+"goal_edit_section_flower" = "花";
+"goal_edit_title_placeholder" = "活動（例：Reading）";
+"goal_edit_time_hint" = "※ 過去の時間は選べません\n※ 終了は開始より後になります";
+"goal_edit_hint_title" = "ヒント";
+"goal_edit_hint_body" = "・タップで編集、スワイプで解除もできます\n・開始前は「開始する」も選べます";
+"goal_edit_error_empty_title" = "タイトルを入力してください";
+"goal_edit_error_no_sensor" = "センサーを1つ以上選んでください";
+"goal_edit_error_past_start" = "開始時間が過去になっています";
+"goal_edit_error_end_before_start" = "終了時間は開始より後にしてください";
+
+"goal_duration_minutes_format" = "%d分";
+"goal_list_date_format" = "日付：%@";
+"goal_list_time_format" = "時間：%@";
+
+"focus_today_goal" = "今日の目標";
+"focus_completed" = "完了";
+"focus_stat_continue" = "継続";
+"focus_stat_interrupt" = "中断";
+"focus_stat_goal" = "目標";
+
+"time_hour_minute_format" = "%d時間%d分";
+"time_minute_format" = "%d分";
+
+"focus_sensor_status" = "センサーの状態";
+"sensor_enabled" = "有効";
+"sensor_disabled" = "無効";
+
+"focus_today_goal" = "今日の目標";
+"focus_completed" = "完了";
+"focus_stat_continue" = "継続";
+"focus_stat_interrupt" = "中断";
+"focus_stat_goal" = "目標";
+
+"time_hour_minute_format" = "%d時間%d分";
+"time_minute_format" = "%d分";
+
+"focus_sensor_status" = "センサーの状態";
+"sensor_enabled" = "有効";
+"sensor_disabled" = "無効";
+
+"sensor_title_screen" = "画面センサー";
+"sensor_title_motion" = "動きセンサー";
+"sensor_title_sound" = "音センサー";
+
+"focus_exit_title" = "集中モード";
+"focus_exit_continue" = "続ける";
+"focus_exit_stop" = "停止";
+
+"completion_title" = "集中完了！";
+"completion_total_focus" = "総集中時間";
+"completion_today_result" = "今日の成果";
+"completion_goal_minutes_format" = "目標：%d分";
+"completion_achievement_format" = "達成：%d%%";
+"completion_interrupt_format" = "中断回数：%d回";
+"completion_focus_theme" = "集中テーマ";
+"completion_back_home" = "ホームに戻る";
+
+"sensor_row_motion" = "動き：";
+"sensor_row_sound" = "音：";
+"sensor_row_screen" = "画面：";
+
+"sensor_motion_moving" = "moving";
+"sensor_motion_still" = "still";
+"sensor_sound_db_format" = "%d dB";
+
+"sensor_status_caution" = "要注意";
+"sensor_status_good" = "良好";
+"sensor_status_quiet" = "静かな環境";
+
+"sensor_screen_active" = "使用中";
+"sensor_screen_background" = "離席";
+"sensor_screen_locked" = "ロック";
+
+"sensor_screen_sub_active" = "active";
+"sensor_screen_sub_background" = "background";
+"sensor_screen_sub_locked" = "locked";
+
+/* Group */
+"group_title_create_join" = "グループ作成/参加";
+"group_mode_create" = "作成";
+"group_mode_join" = "参加";
+
+"group_create_title" = "グループ作成";
+"group_field_name" = "グループ名（必須）";
+"group_start_title" = "開始";
+"group_start_picker_label" = "開始時刻";
+"group_duration_format" = "時間: %d分";
+"group_status_copied_code" = "招待コードをコピーしました";
+
+"group_create_btn_create" = "グループを作成";
+"group_create_btn_creating" = "作成中...";
+
+"group_details_title" = "詳細設定";
+"group_field_purpose_optional" = "目的（任意）";
+
+"group_toggle_screen" = "Screen sensor (操作/画面)";
+"group_toggle_motion" = "Motion sensor (加速度)";
+"group_toggle_sound" = "Sound sensor (音)";
+
+"group_start_at_format" = "開始予定: %@";
+
+"group_alert_created_title" = "グループを作成しました";
+"group_alert_created_message" = "参加のページから、グループに参加してください。";
+
+"group_error_name_required" = "グループ名は必須です";
+"group_error_create_failed" = "Create failed";
+
+"group_copy" = "コピー";
+"group_copy_done" = "コピー済み";
+
+"group_start_mode_now" = "すぐ開始";
+"group_start_mode_after10" = "10分後に開始";
+"group_start_mode_pick" = "開始時刻を指定";
+
+/* Join */
+"group_join_title" = "グループ参加";
+"group_join_hint" = "友達にもらったグループコードを入力";
+"group_join_placeholder" = "例：ABC-123";
+"group_field_nickname_required" = "ニックネーム（必須）";
+"group_join_flower_label" = "花";
+"group_join_avatar_label" = "アバター";
+"group_join_btn" = "グループに参加して開始";
+"group_error_join_failed" = "参加に失敗しました";
+
+/* Waiting */
+"waiting_title" = "待機中";
+"waiting_subtitle" = "開始時刻になったら自動でスタートします。";
+"waiting_remaining_format" = "開始まで %@";
+"waiting_members_count" = "メンバー（%d）";
+"waiting_no_members" = "まだメンバーがいません";
+
+/* Focus */
+"focus_default_title" = "フォーカスセッション";
+"focus_status_active" = "集中中 🌿";
+"focus_status_break" = "休憩 / 操作中";
+"focus_team_status" = "チーム状況";
+"focus_realtime" = "リアルタイム";
+"focus_count_focusing" = "集中中";
+"focus_count_members" = "メンバー";
+"focus_member_active" = "集中中";
+"focus_member_waiting" = "待機中";
+
+
+/* Complete */
+"complete_title" = "セッションが終了しました 🌿";
+"complete_duration_format" = "%d分";
+"complete_label_time" = "時間";
+"complete_label_members" = "メンバー";
+"complete_label_focus" = "集中";
+"complete_member_list" = "メンバー一覧";
+"complete_no_members" = "メンバー情報がありません";
+"complete_back_button" = "戻る";
+"complete_note" = "このセッションコードはもう使用できません。";
+"complete_people_fmt" = "%d人";
+"complete_focusing_fmt" = "%d人";
+"group_status_focusing_emoji" = "🌿";
+"group_status_sleep_emoji" = "😴";
+
+/*auth*/
+"common_ok" = "OK";
+
+"auth_app_title" = "SHIZUKA BLOOM";
+"auth_app_tagline" = "スマホを置いて、心を咲かせよう";
+
+"auth_login_title" = "ログイン";
+"auth_no_account" = "アカウントをお持ちでないですか？";
+"auth_signup_link" = "新規登録";
+
+"auth_email_placeholder" = "メールアドレスを入力";
+"auth_password_placeholder" = "パスワードを入力";
+"auth_password_create_placeholder" = "パスワードを作成";
+"auth_password_confirm_placeholder" = "パスワードを再入力";
+
+"auth_remember_me" = "ログイン情報を保存";
+"auth_forgot_password" = "パスワードを忘れた？";
+"auth_reset_sending" = "送信中...";
+
+"auth_reset_alert_title" = "パスワード再設定";
+"auth_reset_enter_email_first" = "先にメールアドレスを入力してください。";
+"auth_reset_sent_message_fmt" = "再設定メールを送信しました：\n%@";
+
+"auth_login_button" = "ログイン";
+"auth_login_loading" = "ログイン中...";
+
+"auth_or_continue" = "または";
+"auth_google_button" = "Googleで続ける";
+
+"auth_error_email_password_required" = "メールアドレスとパスワードは必須です。";
+"auth_error_displayname_required" = "表示名は必須です。";
+"auth_error_password_mismatch" = "パスワードが一致しません。";
+
+"auth_create_account_title" = "アカウント作成";
+"auth_create_account_subtitle" = "はじめての方はこちら";
+"auth_displayname_placeholder" = "表示名";
+
+"auth_signup_button" = "登録";
+"auth_signup_loading" = "作成中...";
+
+"auth_back_to_login" = "ログインに戻る";
+
+/* Common */
+"common_cancel" = "キャンセル";
+
+/* Focus Room */
+"focus_default_title" = "フォーカスルーム";
+"focus_status_active" = "集中中";
+"focus_status_break" = "休憩中";
+
+"focus_team_status" = "チームの状態";
+"focus_realtime" = "リアルタイム";
+"focus_count_focusing" = "集中している人";
+"focus_count_members" = "参加人数";
+"focus_member_active" = "集中中";
+"focus_member_waiting" = "待機中";
+
+/* Leave group */
+"focus_leave_title" = "グループから退出しますか？";
+"focus_leave_message" = "退出するとメンバー一覧から消えます。";
+"focus_leave_confirm" = "退出する";
+
+"home_today_goal_title" = "今日の目標";
+"home_today_goal_progress_format" = "%d / %d 分";
+"home_today_goal_achieved" = "目標を達成しました";
+"home_today_goal_remaining_format" = "あと %d 分で達成";
+
+
+"goals_count" = "予定：%d 件（有効 %d）";
+
+
+"settings_testmode_title" = "テストモード";
+"settings_testmode_subtitle" = "デモ・デバッグ用に集中タイマーを短くします。";
+
+"settings_testduration_title" = "テスト時間";
+"settings_testduration_subtitle" = "テストモードONの間、すべての集中セッションに適用されます。";
+
+"settings_testduration_option_seconds" = "%d秒";
+"settings_testduration_current_format" = "%d秒";
+
+
+"edit_profile_tap_photo_hint" = "写真をタップして変更";

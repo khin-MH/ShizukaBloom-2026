@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>103387846556-o9lemjt23j47s4e2g38m34obc06jfs9b.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.103387846556-o9lemjt23j47s4e2g38m34obc06jfs9b</string>
+	<key>API_KEY</key>
+	<string>AIzaSyD1VNrl_1WIyiFlE84zKK-2Q2J8PEU7WXs</string>
+	<key>GCM_SENDER_ID</key>
+	<string>103387846556</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>jp.ac.jec.cm0113.Shizuka-Bloom</string>
+	<key>PROJECT_ID</key>
+	<string>shizukabloom</string>
+	<key>STORAGE_BUCKET</key>
+	<string>shizukabloom.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false/>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false/>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true/>
+	<key>IS_GCM_ENABLED</key>
+	<true/>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true/>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:103387846556:ios:9d0d1741f7f66d2a8a5a59</string>
+</dict>
+</plist>
